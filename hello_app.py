@@ -4,4 +4,4 @@ app = Flask(__name__)
 
 @app.route("/")
 def hello_world():
-    return "<p>hello, world, hahaha! Try to change something</p>"
+    return "<p>hello, world, hahaha! Wait a second...</p>"
